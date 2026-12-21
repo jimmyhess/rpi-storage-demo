@@ -1,0 +1,65 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Step 2 of 2</p>
+    <h1>Reserve a unit</h1>
+    <p class="lede">Tell us which door, and how to reach you. On the live site, the office would call to confirm the door is actually open. This page stops before that. Nothing is sent, and nothing is held.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap reserve-layout">
+    <div data-chooser>
+      <h2>Choose an open door</h2>
+      <p class="meta">These are the open doors in the example. A hold or a rented door is not on this list.</p>
+      {{ range $fac := $inv.facilities }}
+        <div data-fac-block="{{ $fac.id }}">
+          <h3 style="margin-top: 1rem">{{ $fac.name }}</h3>
+          <div class="chips">
+            {{ range $inv.openings }}
+              {{ if eq .facility $fac.id }}
+                <a class="chip" data-choice data-facility="{{ .facility }}" href="/reserve/?facility={{ .facility }}&amp;unit={{ .unit }}">{{ .unit }} · {{ .label }} · ${{ .price }}</a>
+              {{ end }}
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    </div>
+    <div data-sheet hidden>
+      <article class="prose-card">
+        <p class="kicker">You picked</p>
+        <h2 data-sheet-title>Unit</h2>
+        <p class="price" data-sheet-price></p>
+        <p data-sheet-copy></p>
+        <p data-sheet-fits></p>
+        <p class="meta">Plus a one-time ${{ site.Params.gateFee }} gate fee. The first month is prorated. The lease is month to month. A lock at the office is ${{ site.Params.lockPrice }}.</p>
+        <form data-reserve-form>
+          <label for="name">Your name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="move">Move-in day</label>
+          <input id="move" name="move" type="date" required>
+          <label for="note">What you are storing <span style="font-weight: 500; color: var(--muted)">(optional)</span></label>
+          <textarea id="note" name="note" rows="3"></textarea>
+          <div class="hero-actions">
+            <button class="btn" type="submit">Send the sample request</button>
+            <a class="btn btn-ghost" href="/units/">Pick a different unit</a>
+          </div>
+        </form>
+        <div class="confirm" data-confirm hidden tabindex="-1">
+          <p class="kicker">Sample confirmation</p>
+          <p class="confirm-code" data-confirm-code></p>
+          <p data-confirm-copy></p>
+          <p><strong>Nothing was sent, and the unit is not held.</strong> If this were the live site, the office would call to confirm the door, then take the ${{ site.Params.gateFee }} gate fee. Rent would start on the move-in day, prorated.</p>
+          <p>The office is {{ site.Params.phone }}, weekdays 9 to 5.</p>
+          <a class="btn" href="tel:{{ site.Params.phoneTel }}">Call the office</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<script id="rpi-openings" type="application/json">{{ $inv.openings | jsonify | safeHTML }}</script>
+{{ end }}

@@ -1,0 +1,198 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+{{ $phrases := dict "5x10" "Boxes, a bike, seasonal clothes" "10x10" "A bedroom of furniture" "10x20" "A one-bedroom apartment" "10x40" "A boat, camper, or shorter RV" }}
+{{ $sm := index $inv.facilities 0 }}
+{{ range $inv.facilities }}{{ if eq .id "spring-mills" }}{{ $sm = . }}{{ end }}{{ end }}
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Berkeley County self-storage</p>
+      <h1>Pick an open door.</h1>
+      <p class="lede">Five RPI lots, from Falling Waters to Hedgesville. The map shows which units are free and what they cost. The lease is month to month. The office confirms a real door.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/units/">See open units</a>
+        <a class="btn btn-ghost" href="#lot">Look at the map</a>
+      </div>
+      <ul class="trust">
+        <li>Month to month</li>
+        <li>Gate access, day and night</li>
+        <li>${{ site.Params.gateFee }} gate fee, once</li>
+      </ul>
+    </div>
+    <figure class="hero-photo">
+      <img src="/img/hero.jpg" alt="A row of blue storage doors along a gravel lane, one door open, with wooded hills behind." width="2000" height="1125">
+    </figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Start with the stuff</p>
+        <h2>What are you storing?</h2>
+      </div>
+    </div>
+    <div class="choices">
+      {{ range $id := slice "5x10" "10x10" "10x20" "10x40" }}
+        {{ range $inv.sizeGuide }}
+          {{ if eq .id $id }}
+            <a class="choice" href="/units/?size={{ .id }}">
+              <span>{{ index $phrases $id }}</span>
+              <strong>{{ .label }}</strong>
+              <em>from ${{ .fromPrice }} a month</em>
+            </a>
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 0">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Open in this example</p>
+        <h2>Four doors you can reserve now</h2>
+      </div>
+      <a href="/units/">All {{ $inv.totals.open }} open units</a>
+    </div>
+    <div class="cards">
+      {{ range $inv.featured }}
+        <article class="card">
+          <p class="kicker">{{ .facilityName }}</p>
+          <h3>Unit {{ .unit }}</h3>
+          <p class="price">${{ .price }} <span>a month</span></p>
+          <p class="meta">{{ .label }} · {{ .sqft }} sq ft<br>{{ .street }}</p>
+          <a class="btn" href="/reserve/?facility={{ .facility }}&amp;unit={{ .unit }}">Reserve this unit</a>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lot">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ $sm.name }}</p>
+        <h2>{{ $sm.openCount }} open doors on the sample map</h2>
+        <p class="lede">{{ $sm.summary }} The real lot is listed as {{ $sm.countLabel | lower }}. This map is a sample you can click.</p>
+      </div>
+      <a class="btn btn-ghost" href="/locations/spring-mills/">Open this lot</a>
+    </div>
+    {{ partial "yard.html" (dict "facility" $sm) }}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Five lots</p>
+        <h2>Where the units are</h2>
+        <p class="lede">Not to scale. Each pin opens that lot’s door map.</p>
+      </div>
+    </div>
+    <div class="county">
+      <div class="county-road" aria-hidden="true"></div>
+      {{ range $inv.facilities }}
+        <a class="pin" style="left: {{ .pinX }}%; top: {{ .pinY }}%;" href="/locations/{{ .id }}/">
+          <span class="pin-dot"></span>
+          <span class="pin-card"><strong>{{ .name }}</strong><em>{{ .openCount }} open · from ${{ .fromPrice }}</em></span>
+        </a>
+      {{ end }}
+    </div>
+    <div class="cards" style="margin-top: 0.9rem">
+      {{ range $inv.facilities }}
+        <a class="card" href="/locations/{{ .id }}/" style="text-decoration: none; color: inherit;">
+          <p class="kicker">{{ .area }}</p>
+          <h3>{{ .name }}</h3>
+          <p class="meta">{{ .street }}<br>{{ .city }}</p>
+          <p>{{ .summary }}</p>
+          <p><strong>{{ .openCount }} open</strong> in this example · from ${{ .fromPrice }}/mo</p>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 0">
+  <div class="wrap split-grid">
+    <figure class="frame">
+      <img src="/img/interior.jpg" alt="Looking out of an open storage unit at boxes, a covered chair, and green hills." width="1600" height="1067">
+    </figure>
+    <div class="split-copy">
+      <p class="eyebrow">Size, in plain words</p>
+      <h2>A 10 × 10 is a bedroom. A 10 × 20 is a one-bedroom apartment.</h2>
+      <p>The size guide draws every floor at the same scale, and lists which lot has that size.</p>
+      <a class="btn" href="/sizes/">Open the size guide</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 0">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What you actually pay</p>
+        <h2>Rent, a gate fee, and a lock if you need one.</h2>
+      </div>
+    </div>
+    <div class="cost-grid">
+      <article class="cost">
+        <strong>Month to month</strong>
+        <p>No yearly contract. The first month is prorated from the day you move in.</p>
+      </article>
+      <article class="cost">
+        <strong>${{ site.Params.gateFee }} once</strong>
+        <p>Administration fee for 24-hour gate access. After that, the code works day and night.</p>
+      </article>
+      <article class="cost">
+        <strong>${{ site.Params.lockPrice }} lock</strong>
+        <p>Sold at the office, if you do not already have one. Office hours are weekdays, 9 to 5.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 0">
+  <div class="wrap split-grid">
+    <div class="split-copy">
+      <p class="eyebrow">After dark</p>
+      <h2>The office closes. The gate does not.</h2>
+      <p>Weekdays 9 to 5 at 1176 T.J. Jackson Drive, Suite C, if you want a person. Your code still opens the gate on Saturday night. The lots are fenced, lighted, and on camera.</p>
+      <a class="btn btn-ghost" href="/how-it-works/">How reserving works</a>
+    </div>
+    <figure class="frame">
+      <img src="/img/dusk.jpg" alt="An open gate at dusk, with lights on along a row of blue storage doors and a mountain ridge behind." width="1800" height="1012">
+    </figure>
+  </div>
+</section>
+
+<section class="band" style="padding-top: 0">
+  <div class="wrap split-grid">
+    <figure class="frame">
+      <img src="/img/rv.jpg" alt="A motorhome and two boats on trailers in a fenced gravel lot, with wooded hills behind." width="1800" height="1012">
+    </figure>
+    <div class="split-copy">
+      <p class="eyebrow">RV and boat</p>
+      <h2>Outdoor stalls from $75.</h2>
+      <p>217 Lynnhaven Drive. Stalls from 10 × 40 to 12 × 60, for an RV, a boat, a trailer, or a camper. Fenced, lighted, and on camera, with your own keypad code.</p>
+      <a class="btn" href="/locations/rv/">See open stalls</a>
+    </div>
+  </div>
+</section>
+
+<section class="closeout">
+  <p class="eyebrow">When you are ready</p>
+  <h2>Reserve a door, then the office confirms it.</h2>
+  <p>On this demo the request stays on the page. Nothing is held, and nobody is called. The real next step is a call from the office.</p>
+  <div class="hero-actions">
+    <a class="btn" href="/reserve/">Reserve a unit</a>
+    <a class="btn btn-ghost" href="tel:{{ site.Params.phoneTel }}">Call {{ site.Params.phone }}</a>
+  </div>
+</section>
+{{ end }}

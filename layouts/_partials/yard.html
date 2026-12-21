@@ -1,0 +1,70 @@
+{{ $fac := .facility }}
+<div class="yard-wrap" data-lot>
+  <div class="chips" role="group" aria-label="Show a size">
+    <button class="chip" type="button" data-size-chip="all" aria-pressed="true">All sizes</button>
+    {{ $seen := slice }}
+    {{ range $fac.buildings }}
+      {{ if not (in $seen .size) }}
+        <button class="chip" type="button" data-size-chip="{{ .size }}" aria-pressed="false">{{ .label }}</button>
+        {{ $seen = $seen | append .size }}
+      {{ end }}
+    {{ end }}
+  </div>
+  <div class="yard-layout">
+    <div class="yard">
+      <div class="yard-top">
+        <p class="yard-gate"><span>Gate</span> Sample layout. Gold is open.</p>
+        <p class="legend">
+          <span><i class="swatch-open"></i>Open</span>
+          <span><i class="swatch-hold"></i>On hold</span>
+          <span><i class="swatch-rented"></i>Rented</span>
+        </p>
+      </div>
+      {{ range $b := $fac.buildings }}
+        <section class="brow" data-size="{{ $b.size }}">
+          <div class="brow-label">
+            <strong>{{ $b.name }}</strong>
+            <span>{{ $b.label }}</span>
+            <span>${{ $b.price }}/mo</span>
+          </div>
+          <div class="doors">
+            {{ range $u := $b.units }}
+              {{ $money := printf "%.0f" $b.price }}
+              {{ $label := print "Unit " $u.id ", " $b.label ", $" $money " a month" }}
+              {{ if eq $u.status "open" }}
+                <a class="door is-open{{ if eq $fac.kind "stall" }} stall{{ end }}"
+                   {{ if eq $fac.kind "stall" }}style="--d: {{ $b.d }}"{{ end }}
+                   href="/reserve/?facility={{ $fac.id }}&amp;unit={{ $u.id }}"
+                   data-unit="{{ $u.id }}" data-status="open" data-label="{{ $b.label }}" data-price="{{ $b.price }}" data-fits="{{ $b.fits }}" data-place="{{ $fac.name }}"
+                   aria-label="{{ $label }}, open">
+                  <span class="door-id">{{ $u.id }}</span>
+                </a>
+              {{ else if eq $u.status "hold" }}
+                <button class="door is-hold{{ if eq $fac.kind "stall" }} stall{{ end }}" type="button"
+                   {{ if eq $fac.kind "stall" }}style="--d: {{ $b.d }}"{{ end }}
+                   data-unit="{{ $u.id }}" data-status="hold" data-label="{{ $b.label }}" data-price="{{ $b.price }}" data-fits="{{ $b.fits }}" data-place="{{ $fac.name }}"
+                   aria-label="{{ $label }}, on hold">
+                  <span class="door-id">{{ $u.id }}</span>
+                </button>
+              {{ else }}
+                <button class="door is-rented{{ if eq $fac.kind "stall" }} stall{{ end }}" type="button"
+                   {{ if eq $fac.kind "stall" }}style="--d: {{ $b.d }}"{{ end }}
+                   data-unit="{{ $u.id }}" data-status="rented" data-label="{{ $b.label }}" data-price="{{ $b.price }}" data-fits="{{ $b.fits }}" data-place="{{ $fac.name }}"
+                   aria-label="{{ $label }}, rented">
+                  <span class="door-id">{{ $u.id }}</span>
+                </button>
+              {{ end }}
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+    </div>
+    <aside class="panel" data-panel aria-live="polite">
+      <p class="kicker">This door</p>
+      <h2 data-panel-title>Tap a gold door</h2>
+      <p data-panel-copy>Open doors can be reserved. Blue doors are rented in this example. Striped doors are on hold.</p>
+      <p class="price" data-panel-price hidden></p>
+      <a class="btn" data-panel-go hidden href="/reserve/">Reserve this unit</a>
+    </aside>
+  </div>
+</div>

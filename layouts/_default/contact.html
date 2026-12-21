@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">The office</p>
+    <h1>Contact</h1>
+    <p class="lede">Storage questions go to one office, even if the unit is at another lot.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap contact-grid">
+    <article class="prose-card">
+      <h2>Main office</h2>
+      <p>{{ site.Params.officeStreet }}<br>{{ site.Params.officeCity }}</p>
+      <p>{{ site.Params.officeHours }}</p>
+      <p><a href="tel:{{ site.Params.phoneTel }}">{{ site.Params.phone }}</a><br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      <p><a href="{{ site.Params.payRentURL }}">Pay rent</a> opens the live resident portal.</p>
+      <a class="btn" href="/reserve/">Reserve a unit</a>
+    </article>
+    <div>
+      {{ range $inv.facilities }}
+        <article class="card" style="margin-bottom: 0.7rem">
+          <h3>{{ .full }}</h3>
+          <p class="meta">{{ .street }}<br>{{ .city }}</p>
+          <p><a href="/locations/{{ .id }}/">Lot map</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query={{ .street | urlquery }}%20{{ .city | urlquery }}">Directions</a></p>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

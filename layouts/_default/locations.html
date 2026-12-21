@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Berkeley County</p>
+    <h1>Five lots</h1>
+    <p class="lede">Not to scale. Open a pin for that lot’s doors. The office for all of them is in Falling Waters.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap">
+    <div class="county" style="margin-bottom: 1rem">
+      <div class="county-road" aria-hidden="true"></div>
+      {{ range $inv.facilities }}
+        <a class="pin" style="left: {{ .pinX }}%; top: {{ .pinY }}%;" href="/locations/{{ .id }}/">
+          <span class="pin-dot"></span>
+          <span class="pin-card"><strong>{{ .name }}</strong><em>{{ .openCount }} open · from ${{ .fromPrice }}</em></span>
+        </a>
+      {{ end }}
+    </div>
+    <div class="cards">
+      {{ range $inv.facilities }}
+        <article class="card">
+          <p class="kicker">{{ .area }}</p>
+          <h3>{{ .full }}</h3>
+          <p class="meta">{{ .street }}<br>{{ .city }}</p>
+          <p>{{ .summary }}</p>
+          <p><strong>{{ .openCount }} open</strong> in this example · from ${{ .fromPrice }} a month</p>
+          <a class="btn" href="/locations/{{ .id }}/">Open the map</a>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,46 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Three steps</p>
+    <h1>How reserving works</h1>
+    <p class="lede">You pick the door. The office confirms it is really open. Then you get a gate code.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap">
+    <div class="steps">
+      <article class="step">
+        <h2>Pick a size, or a door</h2>
+        <p>Start from what you are storing, or open a lot map and tap a gold door. The price is on the door. Blue doors are already rented in this example.</p>
+      </article>
+      <article class="step">
+        <h2>Send a move-in day</h2>
+        <p>Leave your name and phone. On the live site that note goes to the office. On this demo it stays in the browser, and you get a sample confirmation number.</p>
+      </article>
+      <article class="step">
+        <h2>The office confirms the door</h2>
+        <p>A request does not hold a unit. Facilities fill up. Someone calls you back about the door you asked for. If it is open, you pay a one-time ${{ site.Params.gateFee }} fee for the gate code, and the first month is prorated from your move-in day.</p>
+      </article>
+    </div>
+    <div class="cost-grid" style="margin-top: 1rem">
+      <article class="cost">
+        <strong>Month to month</strong>
+        <p>Stay as long as you need. There is no yearly contract on storage.</p>
+      </article>
+      <article class="cost">
+        <strong>Weekdays, 9 to 5</strong>
+        <p>The office at {{ site.Params.officeStreet }} is closed Saturday and Sunday. The gate code still works.</p>
+      </article>
+      <article class="cost">
+        <strong>Pay rent anytime</strong>
+        <p>Current tenants use the resident portal. That login is the live one, not part of this demo.</p>
+        <p><a href="{{ site.Params.payRentURL }}">Pay rent</a></p>
+      </article>
+    </div>
+    <div class="hero-actions">
+      <a class="btn" href="/reserve/">Reserve a unit</a>
+      <a class="btn btn-ghost" href="/sizes/">Check a size first</a>
+    </div>
+  </div>
+</section>
+{{ end }}

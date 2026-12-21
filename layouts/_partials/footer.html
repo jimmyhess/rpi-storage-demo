@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">{{ .Site.Params.legalName }}</p>
+      <p>{{ .Site.Params.officeStreet }}<br>{{ .Site.Params.officeCity }}</p>
+      <p><a href="tel:{{ .Site.Params.phoneTel }}">{{ .Site.Params.phone }}</a><br><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+    </div>
+    <div>
+      <p><a href="/units/">Open units</a><br><a href="/locations/">Locations</a><br><a href="/sizes/">Size guide</a><br><a href="/how-it-works/">How reserving works</a></p>
+    </div>
+    <div>
+      <p>{{ .Site.Params.officeHours }}</p>
+      <p><a href="{{ .Site.Params.payRentURL }}">Pay rent</a> opens the live resident portal.</p>
+      <p><a href="/faq/">Questions</a> · <a href="/contact/">Contact</a></p>
+    </div>
+  </div>
+</footer>

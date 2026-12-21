@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+{{ $id := .Params.facility }}
+{{ $fac := index $inv.facilities 0 }}
+{{ range $inv.facilities }}{{ if eq .id $id }}{{ $fac = . }}{{ end }}{{ end }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ $fac.area }}</p>
+    <h1>{{ $fac.full }}</h1>
+    <p class="lede">{{ $fac.detail }}</p>
+    <p>{{ $fac.street }}, {{ $fac.city }}</p>
+    <p><strong>{{ $fac.openCount }} open</strong> of {{ $fac.unitCount }} on this sample map. The real facility is listed as {{ $fac.countLabel | lower }}.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/units/?facility={{ $fac.id }}">See the open {{ if eq $fac.kind "stall" }}stalls{{ else }}units{{ end }}</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query={{ $fac.street | urlquery }}%20{{ $fac.city | urlquery }}">Directions</a>
+    </div>
+    <ul class="trust">
+      {{ range $fac.features }}<li>{{ . }}</li>{{ end }}
+    </ul>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {{ partial "yard.html" (dict "facility" $fac) }}
+  </div>
+</section>
+{{ end }}

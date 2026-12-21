@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Same scale in each group</p>
+    <h1>Which size fits</h1>
+    <p class="lede">Indoor floors are drawn at the same scale. RV stalls are drawn smaller, so a 60-foot stall can sit on the page. Prices are the published rates for that size.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap">
+    {{ range $size := $inv.sizeGuide }}
+      {{ $scale := 8 }}
+      {{ if eq $size.group "rv" }}{{ $scale = 4 }}{{ end }}
+      {{ $w := mul $size.w $scale }}
+      {{ $h := mul $size.d $scale }}
+      <article class="size-row prose-card" id="{{ $size.id }}" style="margin-bottom: 0.8rem">
+        <figure class="drawing">
+          <svg width="{{ $w }}" height="{{ $h }}" viewBox="0 0 {{ $w }} {{ $h }}" role="img" aria-label="{{ $size.label }} feet">
+            <rect x="1.5" y="1.5" width="{{ sub $w 3 }}" height="{{ sub $h 3 }}" rx="4" fill="#e7f2fb" stroke="#0e6eae" stroke-width="2"></rect>
+          </svg>
+          <figcaption>{{ $size.w }} ft wide · {{ $size.d }} ft deep</figcaption>
+        </figure>
+        <div>
+          <p class="kicker">{{ $size.sqft }} sq ft</p>
+          <h2>{{ $size.label }}</h2>
+          <p>{{ $size.fits }}</p>
+          <p class="price">${{ $size.fromPrice }} <span>a month, and up</span></p>
+          <table class="size-table">
+            <thead><tr><th>Lot</th><th>Monthly</th><th></th></tr></thead>
+            <tbody>
+              {{ range $size.offers }}
+                <tr>
+                  <td>{{ .name }}</td>
+                  <td>${{ .price }}</td>
+                  <td><a href="/units/?facility={{ .facility }}&amp;size={{ $size.id }}">See open</a></td>
+                </tr>
+              {{ end }}
+            </tbody>
+          </table>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

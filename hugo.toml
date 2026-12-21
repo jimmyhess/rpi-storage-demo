@@ -1,0 +1,22 @@
+# Root-relative URLs, so the same build works on any host.
+# This demo is not the live rpistoragewv.com site.
+baseURL = "/"
+relativeURLs = false
+locale = "en-us"
+title = "RPI Storage"
+enableRobotsTXT = false
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  brand = "RPI"
+  legalName = "Rental Properties, Inc."
+  description = "A demonstration of a storage site for Rental Properties, Inc. in Berkeley County, West Virginia."
+  payRentURL = "https://panhandlebuilders.managebuilding.com/Resident/portal/login"
+  phone = "(304) 274-5158"
+  phoneTel = "+13042745158"
+  email = "contact@rpistoragewv.com"
+  officeStreet = "1176 T.J. Jackson Drive, Suite C"
+  officeCity = "Falling Waters, WV 25419"
+  officeHours = "Monday to Friday, 9:00 a.m. to 5:00 p.m. Closed Saturday and Sunday."
+  gateFee = 10
+  lockPrice = "12.72"

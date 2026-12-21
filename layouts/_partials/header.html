@@ -1,0 +1,23 @@
+<div class="demo"><strong>Demo site.</strong> The doors and vacancies are examples. Reserving here does not hold a unit.</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/">
+      <img src="/img/logo.png" alt="RPI, Rental Properties, Inc." width="800" height="572">
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="/units/" {{ if eq .RelPermalink "/units/" }}aria-current="page"{{ end }}>Open units</a>
+      <a href="/locations/" {{ if hasPrefix .RelPermalink "/locations/" }}aria-current="page"{{ end }}>Locations</a>
+      <a href="/sizes/" {{ if eq .RelPermalink "/sizes/" }}aria-current="page"{{ end }}>Sizes</a>
+      <a href="/how-it-works/" {{ if eq .RelPermalink "/how-it-works/" }}aria-current="page"{{ end }}>How it works</a>
+      <div class="header-actions mobile-actions">
+        <a class="pay-link" href="{{ .Site.Params.payRentURL }}">Pay rent</a>
+        <a class="btn" href="/reserve/">Reserve a unit</a>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="pay-link" href="{{ .Site.Params.payRentURL }}">Pay rent</a>
+      <a class="btn" href="/reserve/">Reserve a unit</a>
+    </div>
+  </div>
+</header>

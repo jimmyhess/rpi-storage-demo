@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{ $inv := site.Data.inventory }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ $inv.totals.open }} open in this example</p>
+    <h1>Open units</h1>
+    <p class="lede">Every gold door, in one list. Pick one and reserve it. Gray doors stay on the lot maps.</p>
+  </div>
+</section>
+<section class="band" style="padding-top: 0" data-unit-browser>
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Filter by lot">
+      <button class="chip" type="button" data-filter="facility" data-value="all" aria-pressed="true">All lots</button>
+      {{ range $inv.facilities }}
+        <button class="chip" type="button" data-filter="facility" data-value="{{ .id }}" aria-pressed="false">{{ .name }}</button>
+      {{ end }}
+    </div>
+    <div class="chips" role="group" aria-label="Filter by size">
+      <button class="chip" type="button" data-filter="size" data-value="all" aria-pressed="true">All sizes</button>
+      {{ range $inv.sizeGuide }}
+        <button class="chip" type="button" data-filter="size" data-value="{{ .id }}" aria-pressed="false">{{ .label }}</button>
+      {{ end }}
+    </div>
+    <p class="empty" data-empty hidden>Nothing open in that combination on this sample map. Try another size, or call the office for the real list.</p>
+    {{ range $fac := $inv.facilities }}
+      <section data-group style="margin-bottom: 1.4rem">
+        <h2>{{ $fac.name }}</h2>
+        <p class="meta">{{ $fac.street }}, {{ $fac.city }} · <a href="/locations/{{ $fac.id }}/">Show the map</a></p>
+        <div class="unit-grid">
+          {{ range $inv.openings }}
+            {{ if eq .facility $fac.id }}
+              <article class="unit-card" data-card data-size="{{ .size }}" data-facility="{{ .facility }}">
+                <p class="kicker">Unit {{ .unit }}</p>
+                <p class="price">${{ .price }} <span>a month</span></p>
+                <p class="meta">{{ .label }} · {{ .sqft }} sq ft</p>
+                <p>{{ .fits }}</p>
+                <a class="btn" href="/reserve/?facility={{ .facility }}&amp;unit={{ .unit }}">Reserve this unit</a>
+              </article>
+            {{ end }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

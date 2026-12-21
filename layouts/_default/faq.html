@@ -1,0 +1,44 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Straight answers</p>
+    <h1>Questions</h1>
+  </div>
+</section>
+<section class="band" style="padding-top: 0">
+  <div class="wrap faq" style="max-width: 44rem">
+    <details open>
+      <summary>Does reserving on this site hold the unit?</summary>
+      <p>No. A request is not a reservation until the office confirms the door is open. On this demo, the form does not even send the request. You get a sample confirmation so you can see the shape of it.</p>
+    </details>
+    <details>
+      <summary>How do I pay rent?</summary>
+      <p>Use <a href="{{ site.Params.payRentURL }}">Pay rent</a> to sign in to the resident portal, any day. You can also take care of it at the office, {{ site.Params.officeStreet }}, {{ site.Params.officeCity }}, on weekdays.</p>
+    </details>
+    <details>
+      <summary>When is the office open, and when can I get to my unit?</summary>
+      <p>{{ site.Params.officeHours }} The gate code works 24 hours, including at the RV lot. Spring Mills North uses electronic access. The RV lot uses a keypad with your own code.</p>
+    </details>
+    <details>
+      <summary>What does it cost besides rent?</summary>
+      <p>Every unit has a one-time ${{ site.Params.gateFee }} administration fee for 24-hour gate access. Locks are ${{ site.Params.lockPrice }} at the office. Rent is prorated from the move-in date, and the lease is month to month. Call the office about door height, a deposit, a late payment, or insurance. Those rules are not listed here.</p>
+    </details>
+    <details>
+      <summary>Do the units have climate control?</summary>
+      <p>Call the office and ask about the building you want. Climate-controlled units are not advertised.</p>
+    </details>
+    <details>
+      <summary>Which lot has someone on site?</summary>
+      <p>Spring Mills has a manager on site during office hours. The other lots are gated, on camera, and lighted. You can reach the office by phone or online.</p>
+    </details>
+    <details>
+      <summary>Where can I park an RV or a boat?</summary>
+      <p>At 217 Lynnhaven Drive, Martinsburg. Outdoor stalls are 10×40 for $75, 11×40 for $80, 12×40 for $85, and 12×60 for $90 a month. The lot is fenced, lighted, and on camera, with 24-hour keypad access. <a href="/locations/rv/">See the stall map</a>.</p>
+    </details>
+    <details>
+      <summary>The size I want looks rented on the map. Is it really full?</summary>
+      <p>The maps are a sample, so you can try the reservation. Call {{ site.Params.phone }} for a real door.</p>
+    </details>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,3230 @@
+{
+  "sizes": {
+    "5x10": {
+      "w": 5,
+      "d": 10,
+      "sqft": 50,
+      "label": "5 \u00d7 10",
+      "group": "indoor",
+      "fits": "About the floor of a walk-in closet. Boxes, a dresser, a bicycle, and seasonal clothes."
+    },
+    "10x10": {
+      "w": 10,
+      "d": 10,
+      "sqft": 100,
+      "label": "10 \u00d7 10",
+      "group": "indoor",
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes."
+    },
+    "10x15": {
+      "w": 10,
+      "d": 15,
+      "sqft": 150,
+      "label": "10 \u00d7 15",
+      "group": "indoor",
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk."
+    },
+    "10x20": {
+      "w": 10,
+      "d": 20,
+      "sqft": 200,
+      "label": "10 \u00d7 20",
+      "group": "indoor",
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock."
+    },
+    "10x25": {
+      "w": 10,
+      "d": 25,
+      "sqft": 250,
+      "label": "10 \u00d7 25",
+      "group": "indoor",
+      "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances."
+    },
+    "12x20": {
+      "w": 12,
+      "d": 20,
+      "sqft": 240,
+      "label": "12 \u00d7 20",
+      "group": "indoor",
+      "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight."
+    },
+    "12x25": {
+      "w": 12,
+      "d": 25,
+      "sqft": 300,
+      "label": "12 \u00d7 25",
+      "group": "indoor",
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle."
+    },
+    "12x30": {
+      "w": 12,
+      "d": 30,
+      "sqft": 360,
+      "label": "12 \u00d7 30",
+      "group": "indoor",
+      "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials."
+    },
+    "20x20": {
+      "w": 20,
+      "d": 20,
+      "sqft": 400,
+      "label": "20 \u00d7 20",
+      "group": "indoor",
+      "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows."
+    },
+    "20x30": {
+      "w": 20,
+      "d": 30,
+      "sqft": 600,
+      "label": "20 \u00d7 30",
+      "group": "indoor",
+      "fits": "The largest indoor unit. A house worth of furniture, packed in rows."
+    },
+    "10x40": {
+      "w": 10,
+      "d": 40,
+      "sqft": 400,
+      "label": "10 \u00d7 40",
+      "group": "rv",
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper."
+    },
+    "11x40": {
+      "w": 11,
+      "d": 40,
+      "sqft": 440,
+      "label": "11 \u00d7 40",
+      "group": "rv",
+      "fits": "A slightly wider outdoor stall, about 40 feet long."
+    },
+    "12x40": {
+      "w": 12,
+      "d": 40,
+      "sqft": 480,
+      "label": "12 \u00d7 40",
+      "group": "rv",
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome."
+    },
+    "12x60": {
+      "w": 12,
+      "d": 60,
+      "sqft": 720,
+      "label": "12 \u00d7 60",
+      "group": "rv",
+      "fits": "The longest stall, about 60 feet long and 12 feet wide."
+    }
+  },
+  "facilities": [
+    {
+      "id": "spring-mills",
+      "name": "Spring Mills",
+      "full": "Spring Mills Storage",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "area": "Northern Berkeley County",
+      "countLabel": "Over 400 units",
+      "pinX": 48,
+      "pinY": 34,
+      "summary": "Drive up to the door. A manager is here on weekdays, and the gate code works overnight.",
+      "detail": "This is the lot people mean when they say Spring Mills. It is the widest mix of sizes, from a closet up to a 20 \u00d7 30, and it is the one with a manager on site during office hours.",
+      "features": [
+        "On-site manager",
+        "Drive-up doors",
+        "Gate code, day and night",
+        "Cameras",
+        "Fenced",
+        "Pest control"
+      ],
+      "kind": "door",
+      "fromPrice": 43,
+      "openCount": 22,
+      "holdCount": 1,
+      "rentedCount": 47,
+      "unitCount": 70,
+      "buildings": [
+        {
+          "id": "A",
+          "name": "Building A",
+          "size": "5x10",
+          "label": "5 \u00d7 10",
+          "sqft": 50,
+          "fits": "About the floor of a walk-in closet. Boxes, a dresser, a bicycle, and seasonal clothes.",
+          "w": 5,
+          "d": 10,
+          "price": 43,
+          "units": [
+            {
+              "id": "A-01",
+              "status": "open"
+            },
+            {
+              "id": "A-02",
+              "status": "rented"
+            },
+            {
+              "id": "A-03",
+              "status": "rented"
+            },
+            {
+              "id": "A-04",
+              "status": "rented"
+            },
+            {
+              "id": "A-05",
+              "status": "rented"
+            },
+            {
+              "id": "A-06",
+              "status": "rented"
+            },
+            {
+              "id": "A-07",
+              "status": "rented"
+            },
+            {
+              "id": "A-08",
+              "status": "open"
+            },
+            {
+              "id": "A-09",
+              "status": "rented"
+            },
+            {
+              "id": "A-10",
+              "status": "rented"
+            },
+            {
+              "id": "A-11",
+              "status": "rented"
+            },
+            {
+              "id": "A-12",
+              "status": "rented"
+            },
+            {
+              "id": "A-13",
+              "status": "rented"
+            },
+            {
+              "id": "A-14",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Building B",
+          "size": "10x10",
+          "label": "10 \u00d7 10",
+          "sqft": 100,
+          "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+          "w": 10,
+          "d": 10,
+          "price": 66,
+          "units": [
+            {
+              "id": "B-01",
+              "status": "rented"
+            },
+            {
+              "id": "B-02",
+              "status": "open",
+              "featured": true
+            },
+            {
+              "id": "B-03",
+              "status": "rented"
+            },
+            {
+              "id": "B-04",
+              "status": "rented"
+            },
+            {
+              "id": "B-05",
+              "status": "rented"
+            },
+            {
+              "id": "B-06",
+              "status": "open"
+            },
+            {
+              "id": "B-07",
+              "status": "rented"
+            },
+            {
+              "id": "B-08",
+              "status": "hold"
+            },
+            {
+              "id": "B-09",
+              "status": "rented"
+            },
+            {
+              "id": "B-10",
+              "status": "open"
+            },
+            {
+              "id": "B-11",
+              "status": "rented"
+            },
+            {
+              "id": "B-12",
+              "status": "rented"
+            },
+            {
+              "id": "B-13",
+              "status": "rented"
+            },
+            {
+              "id": "B-14",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Building C",
+          "size": "10x15",
+          "label": "10 \u00d7 15",
+          "sqft": 150,
+          "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+          "w": 10,
+          "d": 15,
+          "price": 89,
+          "units": [
+            {
+              "id": "C-01",
+              "status": "rented"
+            },
+            {
+              "id": "C-02",
+              "status": "open"
+            },
+            {
+              "id": "C-03",
+              "status": "rented"
+            },
+            {
+              "id": "C-04",
+              "status": "rented"
+            },
+            {
+              "id": "C-05",
+              "status": "open"
+            },
+            {
+              "id": "C-06",
+              "status": "rented"
+            },
+            {
+              "id": "C-07",
+              "status": "rented"
+            },
+            {
+              "id": "C-08",
+              "status": "open"
+            },
+            {
+              "id": "C-09",
+              "status": "rented"
+            },
+            {
+              "id": "C-10",
+              "status": "rented"
+            },
+            {
+              "id": "C-11",
+              "status": "open"
+            },
+            {
+              "id": "C-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Building D",
+          "size": "10x20",
+          "label": "10 \u00d7 20",
+          "sqft": 200,
+          "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+          "w": 10,
+          "d": 20,
+          "price": 130,
+          "units": [
+            {
+              "id": "D-01",
+              "status": "rented"
+            },
+            {
+              "id": "D-02",
+              "status": "open"
+            },
+            {
+              "id": "D-03",
+              "status": "rented"
+            },
+            {
+              "id": "D-04",
+              "status": "rented"
+            },
+            {
+              "id": "D-05",
+              "status": "open"
+            },
+            {
+              "id": "D-06",
+              "status": "rented"
+            },
+            {
+              "id": "D-07",
+              "status": "rented"
+            },
+            {
+              "id": "D-08",
+              "status": "open"
+            },
+            {
+              "id": "D-09",
+              "status": "rented"
+            },
+            {
+              "id": "D-10",
+              "status": "rented"
+            },
+            {
+              "id": "D-11",
+              "status": "open"
+            },
+            {
+              "id": "D-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "name": "Building E",
+          "size": "10x25",
+          "label": "10 \u00d7 25",
+          "sqft": 250,
+          "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances.",
+          "w": 10,
+          "d": 25,
+          "price": 136,
+          "units": [
+            {
+              "id": "E-01",
+              "status": "rented"
+            },
+            {
+              "id": "E-02",
+              "status": "open"
+            },
+            {
+              "id": "E-03",
+              "status": "rented"
+            },
+            {
+              "id": "E-04",
+              "status": "rented"
+            },
+            {
+              "id": "E-05",
+              "status": "open"
+            },
+            {
+              "id": "E-06",
+              "status": "rented"
+            },
+            {
+              "id": "E-07",
+              "status": "rented"
+            },
+            {
+              "id": "E-08",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "name": "Building F",
+          "size": "12x30",
+          "label": "12 \u00d7 30",
+          "sqft": 360,
+          "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials.",
+          "w": 12,
+          "d": 30,
+          "price": 178,
+          "units": [
+            {
+              "id": "F-01",
+              "status": "rented"
+            },
+            {
+              "id": "F-02",
+              "status": "open"
+            },
+            {
+              "id": "F-03",
+              "status": "rented"
+            },
+            {
+              "id": "F-04",
+              "status": "open"
+            },
+            {
+              "id": "F-05",
+              "status": "rented"
+            },
+            {
+              "id": "F-06",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "G",
+          "name": "Building G",
+          "size": "20x30",
+          "label": "20 \u00d7 30",
+          "sqft": 600,
+          "fits": "The largest indoor unit. A house worth of furniture, packed in rows.",
+          "w": 20,
+          "d": 30,
+          "price": 231,
+          "units": [
+            {
+              "id": "G-01",
+              "status": "rented"
+            },
+            {
+              "id": "G-02",
+              "status": "open"
+            },
+            {
+              "id": "G-03",
+              "status": "rented"
+            },
+            {
+              "id": "G-04",
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spring-mills-north",
+      "name": "Spring Mills North",
+      "full": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "area": "Northern Berkeley County",
+      "countLabel": "435 large units",
+      "pinX": 60,
+      "pinY": 16,
+      "summary": "The larger doors. The lot is lighted, and the gate is electronic day and night.",
+      "detail": "North is for people who already know they need a wider unit. Every building here starts at 10 feet across. The lot is fully lighted.",
+      "features": [
+        "435 large units",
+        "Drive-up doors",
+        "Electronic gate, day and night",
+        "Fully lighted",
+        "Cameras",
+        "Fenced",
+        "Pest control"
+      ],
+      "kind": "door",
+      "fromPrice": 66,
+      "openCount": 18,
+      "holdCount": 1,
+      "rentedCount": 35,
+      "unitCount": 54,
+      "buildings": [
+        {
+          "id": "A",
+          "name": "Building A",
+          "size": "10x10",
+          "label": "10 \u00d7 10",
+          "sqft": 100,
+          "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+          "w": 10,
+          "d": 10,
+          "price": 66,
+          "units": [
+            {
+              "id": "A-01",
+              "status": "rented"
+            },
+            {
+              "id": "A-02",
+              "status": "open"
+            },
+            {
+              "id": "A-03",
+              "status": "rented"
+            },
+            {
+              "id": "A-04",
+              "status": "rented"
+            },
+            {
+              "id": "A-05",
+              "status": "rented"
+            },
+            {
+              "id": "A-06",
+              "status": "open"
+            },
+            {
+              "id": "A-07",
+              "status": "rented"
+            },
+            {
+              "id": "A-08",
+              "status": "hold"
+            },
+            {
+              "id": "A-09",
+              "status": "rented"
+            },
+            {
+              "id": "A-10",
+              "status": "open"
+            },
+            {
+              "id": "A-11",
+              "status": "rented"
+            },
+            {
+              "id": "A-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Building B",
+          "size": "10x15",
+          "label": "10 \u00d7 15",
+          "sqft": 150,
+          "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+          "w": 10,
+          "d": 15,
+          "price": 89,
+          "units": [
+            {
+              "id": "B-01",
+              "status": "rented"
+            },
+            {
+              "id": "B-02",
+              "status": "open"
+            },
+            {
+              "id": "B-03",
+              "status": "rented"
+            },
+            {
+              "id": "B-04",
+              "status": "rented"
+            },
+            {
+              "id": "B-05",
+              "status": "open"
+            },
+            {
+              "id": "B-06",
+              "status": "rented"
+            },
+            {
+              "id": "B-07",
+              "status": "rented"
+            },
+            {
+              "id": "B-08",
+              "status": "open"
+            },
+            {
+              "id": "B-09",
+              "status": "rented"
+            },
+            {
+              "id": "B-10",
+              "status": "rented"
+            },
+            {
+              "id": "B-11",
+              "status": "open"
+            },
+            {
+              "id": "B-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Building C",
+          "size": "10x20",
+          "label": "10 \u00d7 20",
+          "sqft": 200,
+          "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+          "w": 10,
+          "d": 20,
+          "price": 130,
+          "units": [
+            {
+              "id": "C-01",
+              "status": "rented"
+            },
+            {
+              "id": "C-02",
+              "status": "open",
+              "featured": true
+            },
+            {
+              "id": "C-03",
+              "status": "rented"
+            },
+            {
+              "id": "C-04",
+              "status": "rented"
+            },
+            {
+              "id": "C-05",
+              "status": "open"
+            },
+            {
+              "id": "C-06",
+              "status": "rented"
+            },
+            {
+              "id": "C-07",
+              "status": "rented"
+            },
+            {
+              "id": "C-08",
+              "status": "open"
+            },
+            {
+              "id": "C-09",
+              "status": "rented"
+            },
+            {
+              "id": "C-10",
+              "status": "rented"
+            },
+            {
+              "id": "C-11",
+              "status": "open"
+            },
+            {
+              "id": "C-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Building D",
+          "size": "12x20",
+          "label": "12 \u00d7 20",
+          "sqft": 240,
+          "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight.",
+          "w": 12,
+          "d": 20,
+          "price": 136,
+          "units": [
+            {
+              "id": "D-01",
+              "status": "rented"
+            },
+            {
+              "id": "D-02",
+              "status": "open"
+            },
+            {
+              "id": "D-03",
+              "status": "rented"
+            },
+            {
+              "id": "D-04",
+              "status": "rented"
+            },
+            {
+              "id": "D-05",
+              "status": "open"
+            },
+            {
+              "id": "D-06",
+              "status": "rented"
+            },
+            {
+              "id": "D-07",
+              "status": "rented"
+            },
+            {
+              "id": "D-08",
+              "status": "open"
+            },
+            {
+              "id": "D-09",
+              "status": "rented"
+            },
+            {
+              "id": "D-10",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "name": "Building E",
+          "size": "12x25",
+          "label": "12 \u00d7 25",
+          "sqft": 300,
+          "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+          "w": 12,
+          "d": 25,
+          "price": 148,
+          "units": [
+            {
+              "id": "E-01",
+              "status": "rented"
+            },
+            {
+              "id": "E-02",
+              "status": "open"
+            },
+            {
+              "id": "E-03",
+              "status": "rented"
+            },
+            {
+              "id": "E-04",
+              "status": "open"
+            },
+            {
+              "id": "E-05",
+              "status": "rented"
+            },
+            {
+              "id": "E-06",
+              "status": "open"
+            },
+            {
+              "id": "E-07",
+              "status": "rented"
+            },
+            {
+              "id": "E-08",
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stonecrest",
+      "name": "Stonecrest",
+      "full": "Stonecrest Self-Storage",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "area": "Hedgesville, next to the DMV",
+      "countLabel": "Over 325 units",
+      "pinX": 18,
+      "pinY": 50,
+      "summary": "Hedgesville, next to the DMV. Gated, lighted, and on camera.",
+      "detail": "Stonecrest sits in Hedgesville, next to the DMV. Handy if you already drive this way. The lot is gated, lighted, and on camera, with drive-up doors.",
+      "features": [
+        "Next to the DMV",
+        "Drive-up doors",
+        "Gate code, day and night",
+        "Fully lighted",
+        "Cameras",
+        "Fenced",
+        "Pest control"
+      ],
+      "kind": "door",
+      "fromPrice": 66,
+      "openCount": 14,
+      "holdCount": 1,
+      "rentedCount": 27,
+      "unitCount": 42,
+      "buildings": [
+        {
+          "id": "A",
+          "name": "Building A",
+          "size": "10x10",
+          "label": "10 \u00d7 10",
+          "sqft": 100,
+          "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+          "w": 10,
+          "d": 10,
+          "price": 66,
+          "units": [
+            {
+              "id": "A-01",
+              "status": "rented"
+            },
+            {
+              "id": "A-02",
+              "status": "open"
+            },
+            {
+              "id": "A-03",
+              "status": "rented"
+            },
+            {
+              "id": "A-04",
+              "status": "rented"
+            },
+            {
+              "id": "A-05",
+              "status": "rented"
+            },
+            {
+              "id": "A-06",
+              "status": "open"
+            },
+            {
+              "id": "A-07",
+              "status": "rented"
+            },
+            {
+              "id": "A-08",
+              "status": "hold"
+            },
+            {
+              "id": "A-09",
+              "status": "rented"
+            },
+            {
+              "id": "A-10",
+              "status": "open"
+            },
+            {
+              "id": "A-11",
+              "status": "rented"
+            },
+            {
+              "id": "A-12",
+              "status": "rented"
+            },
+            {
+              "id": "A-13",
+              "status": "rented"
+            },
+            {
+              "id": "A-14",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Building B",
+          "size": "10x15",
+          "label": "10 \u00d7 15",
+          "sqft": 150,
+          "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+          "w": 10,
+          "d": 15,
+          "price": 89,
+          "units": [
+            {
+              "id": "B-01",
+              "status": "rented"
+            },
+            {
+              "id": "B-02",
+              "status": "open",
+              "featured": true
+            },
+            {
+              "id": "B-03",
+              "status": "rented"
+            },
+            {
+              "id": "B-04",
+              "status": "rented"
+            },
+            {
+              "id": "B-05",
+              "status": "open"
+            },
+            {
+              "id": "B-06",
+              "status": "rented"
+            },
+            {
+              "id": "B-07",
+              "status": "rented"
+            },
+            {
+              "id": "B-08",
+              "status": "open"
+            },
+            {
+              "id": "B-09",
+              "status": "rented"
+            },
+            {
+              "id": "B-10",
+              "status": "rented"
+            },
+            {
+              "id": "B-11",
+              "status": "open"
+            },
+            {
+              "id": "B-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Building C",
+          "size": "10x20",
+          "label": "10 \u00d7 20",
+          "sqft": 200,
+          "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+          "w": 10,
+          "d": 20,
+          "price": 130,
+          "units": [
+            {
+              "id": "C-01",
+              "status": "rented"
+            },
+            {
+              "id": "C-02",
+              "status": "open"
+            },
+            {
+              "id": "C-03",
+              "status": "rented"
+            },
+            {
+              "id": "C-04",
+              "status": "rented"
+            },
+            {
+              "id": "C-05",
+              "status": "open"
+            },
+            {
+              "id": "C-06",
+              "status": "rented"
+            },
+            {
+              "id": "C-07",
+              "status": "rented"
+            },
+            {
+              "id": "C-08",
+              "status": "open"
+            },
+            {
+              "id": "C-09",
+              "status": "rented"
+            },
+            {
+              "id": "C-10",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Building D",
+          "size": "20x20",
+          "label": "20 \u00d7 20",
+          "sqft": 400,
+          "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows.",
+          "w": 20,
+          "d": 20,
+          "price": 250,
+          "units": [
+            {
+              "id": "D-01",
+              "status": "rented"
+            },
+            {
+              "id": "D-02",
+              "status": "open"
+            },
+            {
+              "id": "D-03",
+              "status": "rented"
+            },
+            {
+              "id": "D-04",
+              "status": "open"
+            },
+            {
+              "id": "D-05",
+              "status": "rented"
+            },
+            {
+              "id": "D-06",
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle School",
+      "full": "Eagle School Road Storage",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "area": "Off Eagle School Road",
+      "countLabel": "230 units",
+      "pinX": 44,
+      "pinY": 70,
+      "summary": "Two sizes, on Veronica Drive. Drive up, and use the gate any hour.",
+      "detail": "Eagle School Road Storage is on Veronica Drive, off Eagle School Road, with an easy path to Route 11 and I-81. The lot is 10 \u00d7 10 and 10 \u00d7 20 only, which keeps the choice simple.",
+      "features": [
+        "230 units",
+        "Drive-up doors",
+        "Gate code, day and night",
+        "Cameras",
+        "Fenced",
+        "Pest control"
+      ],
+      "kind": "door",
+      "fromPrice": 66,
+      "openCount": 15,
+      "holdCount": 2,
+      "rentedCount": 35,
+      "unitCount": 52,
+      "buildings": [
+        {
+          "id": "A",
+          "name": "Building A",
+          "size": "10x10",
+          "label": "10 \u00d7 10",
+          "sqft": 100,
+          "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+          "w": 10,
+          "d": 10,
+          "price": 66,
+          "units": [
+            {
+              "id": "A-01",
+              "status": "rented"
+            },
+            {
+              "id": "A-02",
+              "status": "open"
+            },
+            {
+              "id": "A-03",
+              "status": "rented"
+            },
+            {
+              "id": "A-04",
+              "status": "rented"
+            },
+            {
+              "id": "A-05",
+              "status": "rented"
+            },
+            {
+              "id": "A-06",
+              "status": "open"
+            },
+            {
+              "id": "A-07",
+              "status": "rented"
+            },
+            {
+              "id": "A-08",
+              "status": "hold"
+            },
+            {
+              "id": "A-09",
+              "status": "rented"
+            },
+            {
+              "id": "A-10",
+              "status": "open"
+            },
+            {
+              "id": "A-11",
+              "status": "rented"
+            },
+            {
+              "id": "A-12",
+              "status": "rented"
+            },
+            {
+              "id": "A-13",
+              "status": "rented"
+            },
+            {
+              "id": "A-14",
+              "status": "open"
+            },
+            {
+              "id": "A-15",
+              "status": "rented"
+            },
+            {
+              "id": "A-16",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Building B",
+          "size": "10x20",
+          "label": "10 \u00d7 20",
+          "sqft": 200,
+          "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+          "w": 10,
+          "d": 20,
+          "price": 130,
+          "units": [
+            {
+              "id": "B-01",
+              "status": "rented"
+            },
+            {
+              "id": "B-02",
+              "status": "open"
+            },
+            {
+              "id": "B-03",
+              "status": "rented"
+            },
+            {
+              "id": "B-04",
+              "status": "rented"
+            },
+            {
+              "id": "B-05",
+              "status": "open"
+            },
+            {
+              "id": "B-06",
+              "status": "rented"
+            },
+            {
+              "id": "B-07",
+              "status": "rented"
+            },
+            {
+              "id": "B-08",
+              "status": "open"
+            },
+            {
+              "id": "B-09",
+              "status": "rented"
+            },
+            {
+              "id": "B-10",
+              "status": "rented"
+            },
+            {
+              "id": "B-11",
+              "status": "open"
+            },
+            {
+              "id": "B-12",
+              "status": "rented"
+            },
+            {
+              "id": "B-13",
+              "status": "rented"
+            },
+            {
+              "id": "B-14",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Building C",
+          "size": "10x10",
+          "label": "10 \u00d7 10",
+          "sqft": 100,
+          "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+          "w": 10,
+          "d": 10,
+          "price": 66,
+          "units": [
+            {
+              "id": "C-01",
+              "status": "rented"
+            },
+            {
+              "id": "C-02",
+              "status": "open"
+            },
+            {
+              "id": "C-03",
+              "status": "rented"
+            },
+            {
+              "id": "C-04",
+              "status": "rented"
+            },
+            {
+              "id": "C-05",
+              "status": "rented"
+            },
+            {
+              "id": "C-06",
+              "status": "open"
+            },
+            {
+              "id": "C-07",
+              "status": "rented"
+            },
+            {
+              "id": "C-08",
+              "status": "hold"
+            },
+            {
+              "id": "C-09",
+              "status": "rented"
+            },
+            {
+              "id": "C-10",
+              "status": "open"
+            },
+            {
+              "id": "C-11",
+              "status": "rented"
+            },
+            {
+              "id": "C-12",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Building D",
+          "size": "10x20",
+          "label": "10 \u00d7 20",
+          "sqft": 200,
+          "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+          "w": 10,
+          "d": 20,
+          "price": 130,
+          "units": [
+            {
+              "id": "D-01",
+              "status": "rented"
+            },
+            {
+              "id": "D-02",
+              "status": "open"
+            },
+            {
+              "id": "D-03",
+              "status": "rented"
+            },
+            {
+              "id": "D-04",
+              "status": "rented"
+            },
+            {
+              "id": "D-05",
+              "status": "open"
+            },
+            {
+              "id": "D-06",
+              "status": "rented"
+            },
+            {
+              "id": "D-07",
+              "status": "rented"
+            },
+            {
+              "id": "D-08",
+              "status": "open"
+            },
+            {
+              "id": "D-09",
+              "status": "rented"
+            },
+            {
+              "id": "D-10",
+              "status": "rented"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rv",
+      "name": "RV and boat",
+      "full": "RPI RV and boat storage",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "area": "Northern Berkeley County",
+      "countLabel": "Over 85 outdoor stalls",
+      "pinX": 76,
+      "pinY": 40,
+      "summary": "Outdoor stalls for an RV, a boat, a trailer, or a camper. Your own keypad code.",
+      "detail": "A fenced outdoor lot for RVs, boats, trailers, campers, and four-wheelers. Stalls run from 10 \u00d7 40 up to 12 \u00d7 60. The lot is lighted and on camera, and you get a keypad code that works day and night.",
+      "features": [
+        "Outdoor stalls",
+        "Your own keypad code",
+        "Fully lighted",
+        "Cameras",
+        "Fenced",
+        "Month to month"
+      ],
+      "kind": "stall",
+      "fromPrice": 75,
+      "openCount": 16,
+      "holdCount": 0,
+      "rentedCount": 20,
+      "unitCount": 36,
+      "buildings": [
+        {
+          "id": "A",
+          "name": "Row A",
+          "size": "10x40",
+          "label": "10 \u00d7 40",
+          "sqft": 400,
+          "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+          "w": 10,
+          "d": 40,
+          "price": 75,
+          "units": [
+            {
+              "id": "A-01",
+              "status": "rented"
+            },
+            {
+              "id": "A-02",
+              "status": "open"
+            },
+            {
+              "id": "A-03",
+              "status": "rented"
+            },
+            {
+              "id": "A-04",
+              "status": "open"
+            },
+            {
+              "id": "A-05",
+              "status": "rented"
+            },
+            {
+              "id": "A-06",
+              "status": "open"
+            },
+            {
+              "id": "A-07",
+              "status": "rented"
+            },
+            {
+              "id": "A-08",
+              "status": "open"
+            },
+            {
+              "id": "A-09",
+              "status": "rented"
+            },
+            {
+              "id": "A-10",
+              "status": "open"
+            },
+            {
+              "id": "A-11",
+              "status": "rented"
+            },
+            {
+              "id": "A-12",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Row B",
+          "size": "11x40",
+          "label": "11 \u00d7 40",
+          "sqft": 440,
+          "fits": "A slightly wider outdoor stall, about 40 feet long.",
+          "w": 11,
+          "d": 40,
+          "price": 80,
+          "units": [
+            {
+              "id": "B-01",
+              "status": "rented"
+            },
+            {
+              "id": "B-02",
+              "status": "open"
+            },
+            {
+              "id": "B-03",
+              "status": "rented"
+            },
+            {
+              "id": "B-04",
+              "status": "rented"
+            },
+            {
+              "id": "B-05",
+              "status": "open"
+            },
+            {
+              "id": "B-06",
+              "status": "rented"
+            },
+            {
+              "id": "B-07",
+              "status": "rented"
+            },
+            {
+              "id": "B-08",
+              "status": "open"
+            },
+            {
+              "id": "B-09",
+              "status": "rented"
+            },
+            {
+              "id": "B-10",
+              "status": "rented"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Row C",
+          "size": "12x40",
+          "label": "12 \u00d7 40",
+          "sqft": 480,
+          "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+          "w": 12,
+          "d": 40,
+          "price": 85,
+          "units": [
+            {
+              "id": "C-01",
+              "status": "rented"
+            },
+            {
+              "id": "C-02",
+              "status": "open",
+              "featured": true
+            },
+            {
+              "id": "C-03",
+              "status": "rented"
+            },
+            {
+              "id": "C-04",
+              "status": "open"
+            },
+            {
+              "id": "C-05",
+              "status": "rented"
+            },
+            {
+              "id": "C-06",
+              "status": "open"
+            },
+            {
+              "id": "C-07",
+              "status": "rented"
+            },
+            {
+              "id": "C-08",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Row D",
+          "size": "12x60",
+          "label": "12 \u00d7 60",
+          "sqft": 720,
+          "fits": "The longest stall, about 60 feet long and 12 feet wide.",
+          "w": 12,
+          "d": 60,
+          "price": 90,
+          "units": [
+            {
+              "id": "D-01",
+              "status": "rented"
+            },
+            {
+              "id": "D-02",
+              "status": "open"
+            },
+            {
+              "id": "D-03",
+              "status": "rented"
+            },
+            {
+              "id": "D-04",
+              "status": "open"
+            },
+            {
+              "id": "D-05",
+              "status": "rented"
+            },
+            {
+              "id": "D-06",
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "A-01",
+      "size": "5x10",
+      "label": "5 \u00d7 10",
+      "sqft": 50,
+      "fits": "About the floor of a walk-in closet. Boxes, a dresser, a bicycle, and seasonal clothes.",
+      "price": 43,
+      "kind": "door",
+      "w": 5,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "A-08",
+      "size": "5x10",
+      "label": "5 \u00d7 10",
+      "sqft": 50,
+      "fits": "About the floor of a walk-in closet. Boxes, a dresser, a bicycle, and seasonal clothes.",
+      "price": 43,
+      "kind": "door",
+      "w": 5,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-06",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-10",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-14",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-02",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-05",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-08",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-11",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-05",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-08",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-11",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-02",
+      "size": "10x25",
+      "label": "10 \u00d7 25",
+      "sqft": 250,
+      "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances.",
+      "price": 136,
+      "kind": "door",
+      "w": 10,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-05",
+      "size": "10x25",
+      "label": "10 \u00d7 25",
+      "sqft": 250,
+      "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances.",
+      "price": 136,
+      "kind": "door",
+      "w": 10,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-08",
+      "size": "10x25",
+      "label": "10 \u00d7 25",
+      "sqft": 250,
+      "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances.",
+      "price": 136,
+      "kind": "door",
+      "w": 10,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "F-02",
+      "size": "12x30",
+      "label": "12 \u00d7 30",
+      "sqft": 360,
+      "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials.",
+      "price": 178,
+      "kind": "door",
+      "w": 12,
+      "d": 30
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "F-04",
+      "size": "12x30",
+      "label": "12 \u00d7 30",
+      "sqft": 360,
+      "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials.",
+      "price": 178,
+      "kind": "door",
+      "w": 12,
+      "d": 30
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "F-06",
+      "size": "12x30",
+      "label": "12 \u00d7 30",
+      "sqft": 360,
+      "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials.",
+      "price": 178,
+      "kind": "door",
+      "w": 12,
+      "d": 30
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "G-02",
+      "size": "20x30",
+      "label": "20 \u00d7 30",
+      "sqft": 600,
+      "fits": "The largest indoor unit. A house worth of furniture, packed in rows.",
+      "price": 231,
+      "kind": "door",
+      "w": 20,
+      "d": 30
+    },
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "G-04",
+      "size": "20x30",
+      "label": "20 \u00d7 30",
+      "sqft": 600,
+      "fits": "The largest indoor unit. A house worth of furniture, packed in rows.",
+      "price": 231,
+      "kind": "door",
+      "w": 20,
+      "d": 30
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "A-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "A-06",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "A-10",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-02",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-05",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-08",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-11",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-05",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-08",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-11",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-02",
+      "size": "12x20",
+      "label": "12 \u00d7 20",
+      "sqft": 240,
+      "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight.",
+      "price": 136,
+      "kind": "door",
+      "w": 12,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-05",
+      "size": "12x20",
+      "label": "12 \u00d7 20",
+      "sqft": 240,
+      "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight.",
+      "price": 136,
+      "kind": "door",
+      "w": 12,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "D-08",
+      "size": "12x20",
+      "label": "12 \u00d7 20",
+      "sqft": 240,
+      "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight.",
+      "price": 136,
+      "kind": "door",
+      "w": 12,
+      "d": 20
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-02",
+      "size": "12x25",
+      "label": "12 \u00d7 25",
+      "sqft": 300,
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+      "price": 148,
+      "kind": "door",
+      "w": 12,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-04",
+      "size": "12x25",
+      "label": "12 \u00d7 25",
+      "sqft": 300,
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+      "price": 148,
+      "kind": "door",
+      "w": 12,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-06",
+      "size": "12x25",
+      "label": "12 \u00d7 25",
+      "sqft": 300,
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+      "price": 148,
+      "kind": "door",
+      "w": 12,
+      "d": 25
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "E-08",
+      "size": "12x25",
+      "label": "12 \u00d7 25",
+      "sqft": 300,
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+      "price": 148,
+      "kind": "door",
+      "w": 12,
+      "d": 25
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "A-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "A-06",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "A-10",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "A-14",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "B-02",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "B-05",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "B-08",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "B-11",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "C-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "C-05",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "C-08",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "D-02",
+      "size": "20x20",
+      "label": "20 \u00d7 20",
+      "sqft": 400,
+      "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows.",
+      "price": 250,
+      "kind": "door",
+      "w": 20,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "D-04",
+      "size": "20x20",
+      "label": "20 \u00d7 20",
+      "sqft": 400,
+      "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows.",
+      "price": 250,
+      "kind": "door",
+      "w": 20,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "D-06",
+      "size": "20x20",
+      "label": "20 \u00d7 20",
+      "sqft": 400,
+      "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows.",
+      "price": 250,
+      "kind": "door",
+      "w": 20,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-06",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-10",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-14",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-05",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-08",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-11",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-14",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-06",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-10",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-05",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "eagle",
+      "facilityName": "Eagle School",
+      "street": "41 Veronica Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-08",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-02",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-04",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-06",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-08",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-10",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "A-12",
+      "size": "10x40",
+      "label": "10 \u00d7 40",
+      "sqft": 400,
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "price": 75,
+      "kind": "stall",
+      "w": 10,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-02",
+      "size": "11x40",
+      "label": "11 \u00d7 40",
+      "sqft": 440,
+      "fits": "A slightly wider outdoor stall, about 40 feet long.",
+      "price": 80,
+      "kind": "stall",
+      "w": 11,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-05",
+      "size": "11x40",
+      "label": "11 \u00d7 40",
+      "sqft": 440,
+      "fits": "A slightly wider outdoor stall, about 40 feet long.",
+      "price": 80,
+      "kind": "stall",
+      "w": 11,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "B-08",
+      "size": "11x40",
+      "label": "11 \u00d7 40",
+      "sqft": 440,
+      "fits": "A slightly wider outdoor stall, about 40 feet long.",
+      "price": 80,
+      "kind": "stall",
+      "w": 11,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-02",
+      "size": "12x40",
+      "label": "12 \u00d7 40",
+      "sqft": 480,
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "price": 85,
+      "kind": "stall",
+      "w": 12,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-04",
+      "size": "12x40",
+      "label": "12 \u00d7 40",
+      "sqft": 480,
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "price": 85,
+      "kind": "stall",
+      "w": 12,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-06",
+      "size": "12x40",
+      "label": "12 \u00d7 40",
+      "sqft": 480,
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "price": 85,
+      "kind": "stall",
+      "w": 12,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-08",
+      "size": "12x40",
+      "label": "12 \u00d7 40",
+      "sqft": 480,
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "price": 85,
+      "kind": "stall",
+      "w": 12,
+      "d": 40
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-02",
+      "size": "12x60",
+      "label": "12 \u00d7 60",
+      "sqft": 720,
+      "fits": "The longest stall, about 60 feet long and 12 feet wide.",
+      "price": 90,
+      "kind": "stall",
+      "w": 12,
+      "d": 60
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-04",
+      "size": "12x60",
+      "label": "12 \u00d7 60",
+      "sqft": 720,
+      "fits": "The longest stall, about 60 feet long and 12 feet wide.",
+      "price": 90,
+      "kind": "stall",
+      "w": 12,
+      "d": 60
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "D-06",
+      "size": "12x60",
+      "label": "12 \u00d7 60",
+      "sqft": 720,
+      "fits": "The longest stall, about 60 feet long and 12 feet wide.",
+      "price": 90,
+      "kind": "stall",
+      "w": 12,
+      "d": 60
+    }
+  ],
+  "featured": [
+    {
+      "facility": "spring-mills",
+      "facilityName": "Spring Mills",
+      "street": "254 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "B-02",
+      "size": "10x10",
+      "label": "10 \u00d7 10",
+      "sqft": 100,
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "price": 66,
+      "kind": "door",
+      "w": 10,
+      "d": 10
+    },
+    {
+      "facility": "spring-mills-north",
+      "facilityName": "Spring Mills North",
+      "street": "1058 T.J. Jackson Drive",
+      "city": "Falling Waters, WV 25419",
+      "unit": "C-02",
+      "size": "10x20",
+      "label": "10 \u00d7 20",
+      "sqft": 200,
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "price": 130,
+      "kind": "door",
+      "w": 10,
+      "d": 20
+    },
+    {
+      "facility": "stonecrest",
+      "facilityName": "Stonecrest",
+      "street": "236 Ceritos Trail",
+      "city": "Martinsburg, WV 25403",
+      "unit": "B-02",
+      "size": "10x15",
+      "label": "10 \u00d7 15",
+      "sqft": 150,
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "price": 89,
+      "kind": "door",
+      "w": 10,
+      "d": 15
+    },
+    {
+      "facility": "rv",
+      "facilityName": "RV and boat",
+      "street": "217 Lynnhaven Drive",
+      "city": "Martinsburg, WV 25404",
+      "unit": "C-02",
+      "size": "12x40",
+      "label": "12 \u00d7 40",
+      "sqft": 480,
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "price": 85,
+      "kind": "stall",
+      "w": 12,
+      "d": 40
+    }
+  ],
+  "sizeGuide": [
+    {
+      "id": "5x10",
+      "w": 5,
+      "d": 10,
+      "sqft": 50,
+      "label": "5 \u00d7 10",
+      "group": "indoor",
+      "fits": "About the floor of a walk-in closet. Boxes, a dresser, a bicycle, and seasonal clothes.",
+      "fromPrice": 43,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 43
+        }
+      ]
+    },
+    {
+      "id": "10x10",
+      "w": 10,
+      "d": 10,
+      "sqft": 100,
+      "label": "10 \u00d7 10",
+      "group": "indoor",
+      "fits": "A bedroom of furniture. A mattress and frame, a dresser, a few chairs, and a stack of boxes.",
+      "fromPrice": 66,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 66
+        },
+        {
+          "facility": "spring-mills-north",
+          "name": "Spring Mills North",
+          "price": 66
+        },
+        {
+          "facility": "stonecrest",
+          "name": "Stonecrest",
+          "price": 66
+        },
+        {
+          "facility": "eagle",
+          "name": "Eagle School",
+          "price": 66
+        },
+        {
+          "facility": "eagle",
+          "name": "Eagle School",
+          "price": 66
+        }
+      ]
+    },
+    {
+      "id": "10x15",
+      "w": 10,
+      "d": 15,
+      "sqft": 150,
+      "label": "10 \u00d7 15",
+      "group": "indoor",
+      "fits": "A studio or a large bedroom. A sofa, a mattress, and boxes, with room to walk.",
+      "fromPrice": 89,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 89
+        },
+        {
+          "facility": "spring-mills-north",
+          "name": "Spring Mills North",
+          "price": 89
+        },
+        {
+          "facility": "stonecrest",
+          "name": "Stonecrest",
+          "price": 89
+        }
+      ]
+    },
+    {
+      "id": "10x20",
+      "w": 10,
+      "d": 20,
+      "sqft": 200,
+      "label": "10 \u00d7 20",
+      "group": "indoor",
+      "fits": "Furniture from a one-bedroom apartment, or a small business's extra stock.",
+      "fromPrice": 130,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 130
+        },
+        {
+          "facility": "spring-mills-north",
+          "name": "Spring Mills North",
+          "price": 130
+        },
+        {
+          "facility": "stonecrest",
+          "name": "Stonecrest",
+          "price": 130
+        },
+        {
+          "facility": "eagle",
+          "name": "Eagle School",
+          "price": 130
+        },
+        {
+          "facility": "eagle",
+          "name": "Eagle School",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "10x25",
+      "w": 10,
+      "d": 25,
+      "sqft": 250,
+      "label": "10 \u00d7 25",
+      "group": "indoor",
+      "fits": "A one-bedroom apartment, plus bulky pieces such as a table or a few appliances.",
+      "fromPrice": 136,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 136
+        }
+      ]
+    },
+    {
+      "id": "12x20",
+      "w": 12,
+      "d": 20,
+      "sqft": 240,
+      "label": "12 \u00d7 20",
+      "group": "indoor",
+      "fits": "Close to a 10 \u00d7 20, with a wider aisle so furniture does not have to be stacked as tight.",
+      "fromPrice": 136,
+      "offers": [
+        {
+          "facility": "spring-mills-north",
+          "name": "Spring Mills North",
+          "price": 136
+        }
+      ]
+    },
+    {
+      "id": "12x25",
+      "w": 12,
+      "d": 25,
+      "sqft": 300,
+      "label": "12 \u00d7 25",
+      "group": "indoor",
+      "fits": "Furniture from a two-bedroom apartment, if you leave a center aisle.",
+      "fromPrice": 148,
+      "offers": [
+        {
+          "facility": "spring-mills-north",
+          "name": "Spring Mills North",
+          "price": 148
+        }
+      ]
+    },
+    {
+      "id": "12x30",
+      "w": 12,
+      "d": 30,
+      "sqft": 360,
+      "label": "12 \u00d7 30",
+      "group": "indoor",
+      "fits": "Furniture from a two-bedroom home, or a small contractor's tools and materials.",
+      "fromPrice": 178,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 178
+        }
+      ]
+    },
+    {
+      "id": "20x20",
+      "w": 20,
+      "d": 20,
+      "sqft": 400,
+      "label": "20 \u00d7 20",
+      "group": "indoor",
+      "fits": "A garage-sized floor. Furniture from a small house, with room to walk between the rows.",
+      "fromPrice": 250,
+      "offers": [
+        {
+          "facility": "stonecrest",
+          "name": "Stonecrest",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "id": "20x30",
+      "w": 20,
+      "d": 30,
+      "sqft": 600,
+      "label": "20 \u00d7 30",
+      "group": "indoor",
+      "fits": "The largest indoor unit. A house worth of furniture, packed in rows.",
+      "fromPrice": 231,
+      "offers": [
+        {
+          "facility": "spring-mills",
+          "name": "Spring Mills",
+          "price": 231
+        }
+      ]
+    },
+    {
+      "id": "10x40",
+      "w": 10,
+      "d": 40,
+      "sqft": 400,
+      "label": "10 \u00d7 40",
+      "group": "rv",
+      "fits": "An outdoor stall about 40 feet long and 10 feet wide. A boat, a trailer, or a shorter camper.",
+      "fromPrice": 75,
+      "offers": [
+        {
+          "facility": "rv",
+          "name": "RV and boat",
+          "price": 75
+        }
+      ]
+    },
+    {
+      "id": "11x40",
+      "w": 11,
+      "d": 40,
+      "sqft": 440,
+      "label": "11 \u00d7 40",
+      "group": "rv",
+      "fits": "A slightly wider outdoor stall, about 40 feet long.",
+      "fromPrice": 80,
+      "offers": [
+        {
+          "facility": "rv",
+          "name": "RV and boat",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "12x40",
+      "w": 12,
+      "d": 40,
+      "sqft": 480,
+      "label": "12 \u00d7 40",
+      "group": "rv",
+      "fits": "An outdoor stall about 40 feet long and 12 feet wide, for a wider boat or motorhome.",
+      "fromPrice": 85,
+      "offers": [
+        {
+          "facility": "rv",
+          "name": "RV and boat",
+          "price": 85
+        }
+      ]
+    },
+    {
+      "id": "12x60",
+      "w": 12,
+      "d": 60,
+      "sqft": 720,
+      "label": "12 \u00d7 60",
+      "group": "rv",
+      "fits": "The longest stall, about 60 feet long and 12 feet wide.",
+      "fromPrice": 90,
+      "offers": [
+        {
+          "facility": "rv",
+          "name": "RV and boat",
+          "price": 90
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "open": 85,
+    "facilities": 5
+  }
+}

@@ -140,7 +140,11 @@
   var form = document.querySelector("[data-reserve-form]");
   if (!form) return;
   var dataNode = document.getElementById("rpi-openings");
-  var openings = dataNode ? JSON.parse(dataNode.textContent) : [];
+  var openings = [];
+  if (dataNode) {
+    var parsed = JSON.parse(dataNode.textContent);
+    openings = typeof parsed === "string" ? JSON.parse(parsed) : parsed;
+  }
   var params = new URLSearchParams(window.location.search);
   var facility = params.get("facility");
   var unit = params.get("unit");
